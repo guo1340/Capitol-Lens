@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "strategyVersion": "quality-baseline-v3",
-  "builtAt": "2026-12-03T02:45:17.560082+00:00",
-  "asOf": "2026-12-03",
+  "builtAt": "2026-12-04T04:37:15.649078+00:00",
+  "asOf": "2026-12-04",
   "quarter": "2026-Q4",
   "basketDate": "2026-11-26",
   "nextReview": "2027-01-01",
@@ -278,13 +278,13 @@
         }
       ],
       "score": 98.1,
-      "cashYield": 0.028092259702453458,
-      "priceDate": "2026-12-02",
-      "price": 151.72000122070312,
+      "cashYield": 0.028306817221380263,
+      "priceDate": "2026-12-03",
+      "price": 150.57000732421875,
       "sharesDate": "2026-08-21",
       "sharesFiled": "2026-08-26",
-      "marketCapEstimate": 3656452029418.9453,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 3628737176513.672,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "META",
@@ -370,13 +370,13 @@
         }
       ],
       "score": 84.0,
-      "cashYield": 0.04594121358779679,
-      "priceDate": "2026-12-02",
-      "price": 291.6300048828125,
+      "cashYield": 0.045928616555441885,
+      "priceDate": "2026-12-03",
+      "price": 291.7099914550781,
       "sharesDate": "2026-09-30",
       "sharesFiled": "2026-10-29",
-      "marketCapEstimate": 3585299280029.297,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 3586282634948.7305,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "ADBE",
@@ -419,13 +419,13 @@
         }
       ],
       "score": 78.8,
-      "cashYield": 0.11567425868395444,
-      "priceDate": "2026-12-02",
-      "price": 222.80999755859375,
+      "cashYield": 0.11832965237525725,
+      "priceDate": "2026-12-03",
+      "price": 217.80999755859375,
       "sharesDate": "2026-09-18",
       "sharesFiled": "2026-09-22",
-      "marketCapEstimate": 86717651049.80469,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 84771651049.80469,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "MSFT",
@@ -468,13 +468,13 @@
         }
       ],
       "score": 77.6,
-      "cashYield": 0.051692925796395915,
-      "priceDate": "2026-12-02",
-      "price": 476.5400085449219,
+      "cashYield": 0.052736503335903524,
+      "priceDate": "2026-12-03",
+      "price": 467.1099853515625,
       "sharesDate": "2026-10-22",
       "sharesFiled": "2026-10-28",
-      "marketCapEstimate": 3538878815266.332,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 3468849628402.573,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "AAPL",
@@ -517,13 +517,13 @@
         }
       ],
       "score": 76.3,
-      "cashYield": 0.028450004733094947,
-      "priceDate": "2026-12-02",
-      "price": 350.95001220703125,
+      "cashYield": 0.02878630339533549,
+      "priceDate": "2026-12-03",
+      "price": 346.8500061035156,
       "sharesDate": "2026-10-23",
       "sharesFiled": "2026-11-03",
-      "marketCapEstimate": 5100069450294.8,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 5040487415397.4,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "BKNG",
@@ -566,13 +566,13 @@
         }
       ],
       "score": 60.9,
-      "cashYield": 0.08356397593834358,
-      "priceDate": "2026-12-02",
-      "price": 151.39999389648438,
+      "cashYield": 0.08552991889968324,
+      "priceDate": "2026-12-03",
+      "price": 147.9199981689453,
       "sharesDate": "2026-10-26",
       "sharesFiled": "2026-11-03",
-      "marketCapEstimate": 112596365770.60776,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/BKNG?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 110008288573.68233,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/BKNG?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "PG",
@@ -615,13 +615,13 @@
         }
       ],
       "score": 60.9,
-      "cashYield": 0.04840163063686909,
-      "priceDate": "2026-12-02",
-      "price": 174.32000732421875,
+      "cashYield": 0.04817226891888865,
+      "priceDate": "2026-12-03",
+      "price": 175.14999389648438,
       "sharesDate": "2026-09-30",
       "sharesFiled": "2026-10-22",
-      "marketCapEstimate": 404035974463.71075,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/PG?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 405959703349.82434,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/PG?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "COST",
@@ -664,13 +664,13 @@
         }
       ],
       "score": 59.6,
-      "cashYield": 0.03273795560365035,
-      "priceDate": "2026-12-02",
-      "price": 1090.2900390625,
+      "cashYield": 0.03258940030282716,
+      "priceDate": "2026-12-03",
+      "price": 1095.260009765625,
       "sharesDate": "2026-09-29",
       "sharesFiled": "2026-10-07",
-      "marketCapEstimate": 483139515230.9502,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/COST?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 485341855113.17505,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/COST?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "CL",
@@ -713,13 +713,13 @@
         }
       ],
       "score": 53.2,
-      "cashYield": 0.05357101910450679,
-      "priceDate": "2026-12-02",
-      "price": 98.58000183105469,
+      "cashYield": 0.05363631129920023,
+      "priceDate": "2026-12-03",
+      "price": 98.45999908447266,
       "sharesDate": "2026-09-30",
       "sharesFiled": "2026-10-30",
-      "marketCapEstimate": 78363265627.08293,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CL?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 78267872982.20853,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CL?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "CRM",
@@ -730,7 +730,7 @@
       "cashGeneration": 0.13352922844040782,
       "liabilitiesRatio": 0.4733805262454922,
       "periodEnd": "2026-01-31",
-      "filingDate": "2026-08-27",
+      "filingDate": "2026-12-03",
       "facts": [
         {
           "tag": "OperatingIncomeLoss",
@@ -749,26 +749,26 @@
         {
           "tag": "Assets",
           "value": 112305000000,
-          "filed": "2026-08-27",
+          "filed": "2026-12-03",
           "periodEnd": "2026-01-31",
-          "accession": "0001108524-26-000190"
+          "accession": "0001108524-26-000260"
         },
         {
           "tag": "Liabilities",
           "value": 53163000000,
-          "filed": "2026-08-27",
+          "filed": "2026-12-03",
           "periodEnd": "2026-01-31",
-          "accession": "0001108524-26-000190"
+          "accession": "0001108524-26-000260"
         }
       ],
       "score": 49.4,
-      "cashYield": 0.09471925261379271,
-      "priceDate": "2026-12-02",
-      "price": 192.3699951171875,
-      "sharesDate": "2026-08-20",
-      "sharesFiled": "2026-08-27",
-      "marketCapEstimate": 158320505981.4453,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "cashYield": 0.10301397351761582,
+      "priceDate": "2026-12-03",
+      "price": 182.8800048828125,
+      "sharesDate": "2026-11-27",
+      "sharesFiled": "2026-12-03",
+      "marketCapEstimate": 145572483886.71875,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "HD",
@@ -811,13 +811,13 @@
         }
       ],
       "score": 46.8,
-      "cashYield": 0.04591288454796421,
-      "priceDate": "2026-12-02",
-      "price": 356.3299865722656,
+      "cashYield": 0.04610177743843212,
+      "priceDate": "2026-12-03",
+      "price": 354.8699951171875,
       "sharesDate": "2026-11-17",
       "sharesFiled": "2026-11-20",
-      "marketCapEstimate": 355564677774.6151,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/HD?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 354107822020.5646,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/HD?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "LIN",
@@ -860,13 +860,13 @@
         }
       ],
       "score": 46.8,
-      "cashYield": 0.043093710824996696,
-      "priceDate": "2026-12-02",
-      "price": 523.1599731445312,
+      "cashYield": 0.042687363147272124,
+      "priceDate": "2026-12-03",
+      "price": 528.1400146484375,
       "sharesDate": "2026-09-30",
       "sharesFiled": "2026-10-29",
-      "marketCapEstimate": 240174257492.72992,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/LIN?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 242460513765.92004,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/LIN?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "LOW",
@@ -909,13 +909,13 @@
         }
       ],
       "score": 46.8,
-      "cashYield": 0.07434932952411877,
-      "priceDate": "2026-12-02",
-      "price": 236.47000122070312,
+      "cashYield": 0.07384654699306854,
+      "priceDate": "2026-12-03",
+      "price": 238.0800018310547,
       "sharesDate": "2026-11-23",
       "sharesFiled": "2026-11-25",
-      "marketCapEstimate": 132671001381.39294,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/LOW?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 133574288868.58942,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/LOW?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "UNP",
@@ -958,13 +958,13 @@
         }
       ],
       "score": 45.5,
-      "cashYield": 0.05150273323703105,
-      "priceDate": "2026-12-02",
-      "price": 303.5400085449219,
+      "cashYield": 0.05177222323898807,
+      "priceDate": "2026-12-03",
+      "price": 301.9599914550781,
       "sharesDate": "2026-10-16",
       "sharesFiled": "2026-10-22",
-      "marketCapEstimate": 180378776350.46338,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/UNP?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 179439850537.53662,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/UNP?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "CSCO",
@@ -1007,13 +1007,13 @@
         }
       ],
       "score": 40.4,
-      "cashYield": 0.03544941676523316,
-      "priceDate": "2026-12-02",
-      "price": 101.44000244140625,
+      "cashYield": 0.03297257476353502,
+      "priceDate": "2026-12-03",
+      "price": 109.05999755859375,
       "sharesDate": "2026-11-12",
       "sharesFiled": "2026-11-17",
-      "marketCapEstimate": 399921953410.07764,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CSCO?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 429963389321.92236,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CSCO?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "MDT",
@@ -1056,13 +1056,13 @@
         }
       ],
       "score": 37.8,
-      "cashYield": 0.06320712360426939,
-      "priceDate": "2026-12-02",
-      "price": 94.55999755859375,
+      "cashYield": 0.06428810772538188,
+      "priceDate": "2026-12-03",
+      "price": 92.97000122070312,
       "sharesDate": "2026-11-27",
       "sharesFiled": "2026-12-02",
-      "marketCapEstimate": 115967941301.87073,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/MDT?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 114017977186.56464,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/MDT?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "SBUX",
@@ -1105,13 +1105,13 @@
         }
       ],
       "score": 36.5,
-      "cashYield": 0.03977279866562831,
-      "priceDate": "2026-12-02",
-      "price": 110.01000213623047,
+      "cashYield": 0.03999456677461397,
+      "priceDate": "2026-12-03",
+      "price": 109.4000015258789,
       "sharesDate": "2026-11-05",
       "sharesFiled": "2026-11-12",
-      "marketCapEstimate": 125422403435.51636,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/SBUX?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 124726941739.65454,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/SBUX?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "APD",
@@ -1154,13 +1154,13 @@
         }
       ],
       "score": 32.7,
-      "cashYield": 0.0654804949865236,
-      "priceDate": "2026-12-02",
-      "price": 320.989990234375,
+      "cashYield": 0.06494633726522715,
+      "priceDate": "2026-12-03",
+      "price": 323.6300048828125,
       "sharesDate": "2026-10-31",
       "sharesFiled": "2026-11-19",
-      "marketCapEstimate": 71482355180.16968,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/APD?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 72070269042.04016,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/APD?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "CAT",
@@ -1203,13 +1203,13 @@
         }
       ],
       "score": 32.7,
-      "cashYield": 0.04376575829205816,
-      "priceDate": "2026-12-02",
-      "price": 586.1599731445312,
+      "cashYield": 0.043035239025552105,
+      "priceDate": "2026-12-03",
+      "price": 596.1099853515625,
       "sharesDate": "2026-09-30",
       "sharesFiled": "2026-11-04",
-      "marketCapEstimate": 268223388742.93396,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 272776456360.10034,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "CSX",
@@ -1252,13 +1252,13 @@
         }
       ],
       "score": 32.7,
-      "cashYield": 0.047593067405400494,
-      "priceDate": "2026-12-02",
-      "price": 52.58000183105469,
+      "cashYield": 0.04750272507260414,
+      "priceDate": "2026-12-03",
+      "price": 52.68000030517578,
       "sharesDate": "2026-09-30",
       "sharesFiled": "2026-10-21",
-      "marketCapEstimate": 96925881257.16293,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CSX?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 97110218265.36049,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CSX?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "WM",
@@ -1301,13 +1301,13 @@
         }
       ],
       "score": 31.4,
-      "cashYield": 0.062169596063787406,
-      "priceDate": "2026-12-02",
-      "price": 244.4499969482422,
+      "cashYield": 0.06276787491553794,
+      "priceDate": "2026-12-03",
+      "price": 242.1199951171875,
       "sharesDate": "2026-10-23",
       "sharesFiled": "2026-10-28",
-      "marketCapEstimate": 97201854002.71454,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/WM?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 96275363920.34326,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/WM?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "PEP",
@@ -1350,13 +1350,13 @@
         }
       ],
       "score": 27.6,
-      "cashYield": 0.06274049305041217,
-      "priceDate": "2026-12-02",
-      "price": 141.3699951171875,
+      "cashYield": 0.06357697330245465,
+      "priceDate": "2026-12-03",
+      "price": 139.50999450683594,
       "sharesDate": "2026-10-01",
       "sharesFiled": "2026-10-08",
-      "marketCapEstimate": 192650701522.03076,
-      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/PEP?period1=1420070400&period2=1796256000&interval=1d&events=div%2Csplits"
+      "marketCapEstimate": 190116002259.1596,
+      "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/PEP?period1=1420070400&period2=1796342400&interval=1d&events=div%2Csplits"
     },
     {
       "ticker": "AEP",
@@ -1698,19 +1698,19 @@
   ],
   "cashWeight": 0,
   "status": "research_only",
-  "previousSuccessfulAsOf": "2026-12-01",
+  "previousSuccessfulAsOf": "2026-12-03",
   "priceErrors": {},
   "backtest": {
     "status": "available",
     "qualityValue": {
       "start": "2018-01-02",
-      "end": "2026-12-02",
-      "returnPercent": 286.803,
-      "spyPercent": 214.68979999999996,
-      "annualizedPercent": 16.386645643313756,
-      "spyDrawdownPercent": 33.71724244518848,
-      "drawdownPercent": 30.617055273493477,
-      "costs": 176.40080384838632,
+      "end": "2026-12-03",
+      "returnPercent": 284.39660000000003,
+      "spyPercent": 214.82610000000003,
+      "annualizedPercent": 16.299802282501986,
+      "spyDrawdownPercent": 33.71727532114976,
+      "drawdownPercent": 30.617052872118755,
+      "costs": 176.40078446703993,
       "orderCount": 737,
       "curve": [
         {
@@ -1746,7 +1746,7 @@
         {
           "date": "2018-07-03",
           "value": 10289.39,
-          "spy": 10190.17
+          "spy": 10190.16
         },
         {
           "date": "2018-08-02",
@@ -1761,7 +1761,7 @@
         {
           "date": "2018-10-02",
           "value": 11246.43,
-          "spy": 11016.95
+          "spy": 11016.96
         },
         {
           "date": "2018-10-31",
@@ -1796,7 +1796,7 @@
         {
           "date": "2019-05-06",
           "value": 12047.48,
-          "spy": 11178.2
+          "spy": 11178.21
         },
         {
           "date": "2019-06-05",
@@ -1810,7 +1810,7 @@
         },
         {
           "date": "2019-08-05",
-          "value": 11887.45,
+          "value": 11887.44,
           "spy": 10887.33
         },
         {
@@ -1826,12 +1826,12 @@
         {
           "date": "2019-11-01",
           "value": 12910.08,
-          "spy": 11797.75
+          "spy": 11797.76
         },
         {
           "date": "2019-12-03",
           "value": 12885.83,
-          "spy": 11929.16
+          "spy": 11929.17
         },
         {
           "date": "2020-01-03",
@@ -1840,13 +1840,13 @@
         },
         {
           "date": "2020-02-04",
-          "value": 14122.82,
+          "value": 14122.81,
           "spy": 12743.37
         },
         {
           "date": "2020-03-05",
           "value": 13217.32,
-          "spy": 11713.24
+          "spy": 11713.25
         },
         {
           "date": "2020-04-03",
@@ -1861,12 +1861,12 @@
         {
           "date": "2020-06-04",
           "value": 14190.65,
-          "spy": 12128.81
+          "spy": 12128.82
         },
         {
           "date": "2020-07-06",
           "value": 14462.98,
-          "spy": 12404.82
+          "spy": 12404.81
         },
         {
           "date": "2020-08-04",
@@ -1886,17 +1886,17 @@
         {
           "date": "2020-11-02",
           "value": 15542.73,
-          "spy": 12971.03
+          "spy": 12971.04
         },
         {
           "date": "2020-12-02",
-          "value": 17217.39,
-          "spy": 14408.38
+          "value": 17217.38,
+          "spy": 14408.37
         },
         {
           "date": "2021-01-04",
           "value": 17249.03,
-          "spy": 14548.69
+          "spy": 14548.7
         },
         {
           "date": "2021-02-03",
@@ -1910,13 +1910,13 @@
         },
         {
           "date": "2021-04-06",
-          "value": 19267.15,
+          "value": 19267.14,
           "spy": 16073.83
         },
         {
           "date": "2021-05-05",
           "value": 19745.82,
-          "spy": 16454.97
+          "spy": 16454.98
         },
         {
           "date": "2021-06-04",
@@ -1925,13 +1925,13 @@
         },
         {
           "date": "2021-07-06",
-          "value": 20649.67,
+          "value": 20649.66,
           "spy": 17191.0
         },
         {
           "date": "2021-08-04",
           "value": 21036.64,
-          "spy": 17431.23
+          "spy": 17431.24
         },
         {
           "date": "2021-09-02",
@@ -1951,16 +1951,16 @@
         {
           "date": "2021-12-02",
           "value": 23296.52,
-          "spy": 18220.85
+          "spy": 18220.86
         },
         {
           "date": "2022-01-03",
           "value": 24199.82,
-          "spy": 19096.77
+          "spy": 19096.78
         },
         {
           "date": "2022-02-02",
-          "value": 23558.11,
+          "value": 23558.1,
           "spy": 18282.87
         },
         {
@@ -1971,7 +1971,7 @@
         {
           "date": "2022-04-04",
           "value": 23731.33,
-          "spy": 18317.62
+          "spy": 18317.61
         },
         {
           "date": "2022-05-04",
@@ -1980,17 +1980,17 @@
         },
         {
           "date": "2022-06-03",
-          "value": 22073.17,
+          "value": 22073.16,
           "spy": 16462.59
         },
         {
           "date": "2022-07-06",
           "value": 20342.02,
-          "spy": 15434.65
+          "spy": 15434.66
         },
         {
           "date": "2022-08-04",
-          "value": 22180.16,
+          "value": 22180.15,
           "spy": 16679.9
         },
         {
@@ -2001,7 +2001,7 @@
         {
           "date": "2022-10-04",
           "value": 20295.14,
-          "spy": 15284.55
+          "spy": 15284.54
         },
         {
           "date": "2022-11-02",
@@ -2011,12 +2011,12 @@
         {
           "date": "2022-12-02",
           "value": 22765.95,
-          "spy": 16454.83
+          "spy": 16454.84
         },
         {
           "date": "2023-01-04",
           "value": 22018.57,
-          "spy": 15589.95
+          "spy": 15589.94
         },
         {
           "date": "2023-02-03",
@@ -2030,7 +2030,7 @@
         },
         {
           "date": "2023-04-05",
-          "value": 23602.01,
+          "value": 23602.0,
           "spy": 16621.62
         },
         {
@@ -2040,12 +2040,12 @@
         },
         {
           "date": "2023-06-06",
-          "value": 24360.59,
+          "value": 24360.58,
           "spy": 17454.74
         },
         {
           "date": "2023-07-07",
-          "value": 25155.34,
+          "value": 25155.33,
           "spy": 17950.17
         },
         {
@@ -2060,13 +2060,13 @@
         },
         {
           "date": "2023-10-05",
-          "value": 24317.22,
+          "value": 24317.21,
           "spy": 17436.38
         },
         {
           "date": "2023-11-03",
           "value": 25243.73,
-          "spy": 17854.93
+          "spy": 17854.94
         },
         {
           "date": "2023-12-05",
@@ -2081,12 +2081,12 @@
         {
           "date": "2024-02-06",
           "value": 27622.09,
-          "spy": 20372.54
+          "spy": 20372.55
         },
         {
           "date": "2024-03-07",
           "value": 27903.13,
-          "spy": 21231.6
+          "spy": 21231.61
         },
         {
           "date": "2024-04-08",
@@ -2095,7 +2095,7 @@
         },
         {
           "date": "2024-05-07",
-          "value": 28418.15,
+          "value": 28418.14,
           "spy": 21393.97
         },
         {
@@ -2105,8 +2105,8 @@
         },
         {
           "date": "2024-07-09",
-          "value": 29195.26,
-          "spy": 23068.33
+          "value": 29195.25,
+          "spy": 23068.34
         },
         {
           "date": "2024-08-07",
@@ -2131,7 +2131,7 @@
         {
           "date": "2024-12-05",
           "value": 32996.63,
-          "spy": 25255.58
+          "spy": 25255.59
         },
         {
           "date": "2025-01-07",
@@ -2140,7 +2140,7 @@
         },
         {
           "date": "2025-02-07",
-          "value": 31793.93,
+          "value": 31793.92,
           "spy": 25094.56
         },
         {
@@ -2150,18 +2150,18 @@
         },
         {
           "date": "2025-04-09",
-          "value": 29811.4,
-          "spy": 22985.15
+          "value": 29811.39,
+          "spy": 22985.16
         },
         {
           "date": "2025-05-09",
           "value": 30313.28,
-          "spy": 23643.77
+          "spy": 23643.76
         },
         {
           "date": "2025-06-10",
           "value": 32289.72,
-          "spy": 25266.82
+          "spy": 25266.83
         },
         {
           "date": "2025-07-11",
@@ -2171,12 +2171,12 @@
         {
           "date": "2025-08-11",
           "value": 33460.24,
-          "spy": 26721.46
+          "spy": 26721.47
         },
         {
           "date": "2025-09-10",
-          "value": 33740.73,
-          "spy": 27405.97
+          "value": 33740.72,
+          "spy": 27405.98
         },
         {
           "date": "2025-10-09",
@@ -2185,17 +2185,17 @@
         },
         {
           "date": "2025-11-07",
-          "value": 34726.65,
+          "value": 34726.64,
           "spy": 28272.44
         },
         {
           "date": "2025-12-09",
-          "value": 35400.4,
-          "spy": 28781.02
+          "value": 35400.39,
+          "spy": 28781.03
         },
         {
           "date": "2026-01-09",
-          "value": 35875.43,
+          "value": 35875.42,
           "spy": 29332.21
         },
         {
@@ -2206,36 +2206,36 @@
         {
           "date": "2026-03-12",
           "value": 35678.87,
-          "spy": 28148.47
+          "spy": 28148.48
         },
         {
           "date": "2026-04-13",
           "value": 35636.85,
-          "spy": 29074.57
+          "spy": 29074.58
         },
         {
           "date": "2026-05-12",
-          "value": 36079.85,
+          "value": 36079.84,
           "spy": 31281.55
         },
         {
           "date": "2026-06-11",
           "value": 35681.43,
-          "spy": 31263.75
+          "spy": 31263.76
         },
         {
           "date": "2026-07-14",
-          "value": 36475.43,
+          "value": 36475.42,
           "spy": 31942.07
         },
         {
           "date": "2026-08-12",
-          "value": 37930.11,
-          "spy": 32819.82
+          "value": 37930.1,
+          "spy": 32819.83
         },
         {
           "date": "2026-09-11",
-          "value": 37414.92,
+          "value": 37414.91,
           "spy": 32471.44
         },
         {
@@ -2245,13 +2245,13 @@
         },
         {
           "date": "2026-11-10",
-          "value": 39042.2,
+          "value": 39042.19,
           "spy": 31940.04
         },
         {
-          "date": "2026-12-02",
-          "value": 38680.3,
-          "spy": 31468.98
+          "date": "2026-12-03",
+          "value": 38439.66,
+          "spy": 31482.61
         }
       ],
       "audit": [
@@ -8115,13 +8115,13 @@
     },
     "qualityOnly": {
       "start": "2018-01-02",
-      "end": "2026-12-02",
-      "returnPercent": 317.76489999999995,
-      "spyPercent": 214.68979999999996,
-      "annualizedPercent": 17.396352898260027,
-      "spyDrawdownPercent": 33.71724244518848,
-      "drawdownPercent": 31.877606941517385,
-      "costs": 112.64142583583882,
+      "end": "2026-12-03",
+      "returnPercent": 315.04589999999996,
+      "spyPercent": 214.82610000000003,
+      "annualizedPercent": 17.304642786220505,
+      "spyDrawdownPercent": 33.71727532114976,
+      "drawdownPercent": 31.87760518147411,
+      "costs": 112.64141442607989,
       "orderCount": 718,
       "curve": [
         {
@@ -8141,7 +8141,7 @@
         },
         {
           "date": "2018-04-04",
-          "value": 9981.26,
+          "value": 9981.25,
           "spy": 9869.74
         },
         {
@@ -8157,7 +8157,7 @@
         {
           "date": "2018-07-03",
           "value": 10341.96,
-          "spy": 10190.17
+          "spy": 10190.16
         },
         {
           "date": "2018-08-02",
@@ -8172,7 +8172,7 @@
         {
           "date": "2018-10-02",
           "value": 11212.3,
-          "spy": 11016.95
+          "spy": 11016.96
         },
         {
           "date": "2018-10-31",
@@ -8207,7 +8207,7 @@
         {
           "date": "2019-05-06",
           "value": 12129.64,
-          "spy": 11178.2
+          "spy": 11178.21
         },
         {
           "date": "2019-06-05",
@@ -8221,7 +8221,7 @@
         },
         {
           "date": "2019-08-05",
-          "value": 11927.9,
+          "value": 11927.89,
           "spy": 10887.33
         },
         {
@@ -8237,12 +8237,12 @@
         {
           "date": "2019-11-01",
           "value": 13000.07,
-          "spy": 11797.75
+          "spy": 11797.76
         },
         {
           "date": "2019-12-03",
           "value": 12994.24,
-          "spy": 11929.16
+          "spy": 11929.17
         },
         {
           "date": "2020-01-03",
@@ -8257,7 +8257,7 @@
         {
           "date": "2020-03-05",
           "value": 13256.48,
-          "spy": 11713.24
+          "spy": 11713.25
         },
         {
           "date": "2020-04-03",
@@ -8272,12 +8272,12 @@
         {
           "date": "2020-06-04",
           "value": 14227.34,
-          "spy": 12128.81
+          "spy": 12128.82
         },
         {
           "date": "2020-07-06",
           "value": 14641.81,
-          "spy": 12404.82
+          "spy": 12404.81
         },
         {
           "date": "2020-08-04",
@@ -8296,18 +8296,18 @@
         },
         {
           "date": "2020-11-02",
-          "value": 15850.75,
-          "spy": 12971.03
+          "value": 15850.74,
+          "spy": 12971.04
         },
         {
           "date": "2020-12-02",
           "value": 17620.41,
-          "spy": 14408.38
+          "spy": 14408.37
         },
         {
           "date": "2021-01-04",
           "value": 17695.47,
-          "spy": 14548.69
+          "spy": 14548.7
         },
         {
           "date": "2021-02-03",
@@ -8327,7 +8327,7 @@
         {
           "date": "2021-05-05",
           "value": 20483.77,
-          "spy": 16454.97
+          "spy": 16454.98
         },
         {
           "date": "2021-06-04",
@@ -8336,13 +8336,13 @@
         },
         {
           "date": "2021-07-06",
-          "value": 21554.18,
+          "value": 21554.17,
           "spy": 17191.0
         },
         {
           "date": "2021-08-04",
-          "value": 21901.39,
-          "spy": 17431.23
+          "value": 21901.38,
+          "spy": 17431.24
         },
         {
           "date": "2021-09-02",
@@ -8362,12 +8362,12 @@
         {
           "date": "2021-12-02",
           "value": 24019.58,
-          "spy": 18220.85
+          "spy": 18220.86
         },
         {
           "date": "2022-01-03",
           "value": 24799.63,
-          "spy": 19096.77
+          "spy": 19096.78
         },
         {
           "date": "2022-02-02",
@@ -8381,8 +8381,8 @@
         },
         {
           "date": "2022-04-04",
-          "value": 23496.05,
-          "spy": 18317.62
+          "value": 23496.04,
+          "spy": 18317.61
         },
         {
           "date": "2022-05-04",
@@ -8397,7 +8397,7 @@
         {
           "date": "2022-07-06",
           "value": 19456.92,
-          "spy": 15434.65
+          "spy": 15434.66
         },
         {
           "date": "2022-08-04",
@@ -8412,7 +8412,7 @@
         {
           "date": "2022-10-04",
           "value": 19217.31,
-          "spy": 15284.55
+          "spy": 15284.54
         },
         {
           "date": "2022-11-02",
@@ -8422,12 +8422,12 @@
         {
           "date": "2022-12-02",
           "value": 21304.04,
-          "spy": 16454.83
+          "spy": 16454.84
         },
         {
           "date": "2023-01-04",
           "value": 20461.84,
-          "spy": 15589.95
+          "spy": 15589.94
         },
         {
           "date": "2023-02-03",
@@ -8477,7 +8477,7 @@
         {
           "date": "2023-11-03",
           "value": 26321.53,
-          "spy": 17854.93
+          "spy": 17854.94
         },
         {
           "date": "2023-12-05",
@@ -8492,21 +8492,21 @@
         {
           "date": "2024-02-06",
           "value": 30206.09,
-          "spy": 20372.54
+          "spy": 20372.55
         },
         {
           "date": "2024-03-07",
-          "value": 31523.75,
-          "spy": 21231.6
+          "value": 31523.74,
+          "spy": 21231.61
         },
         {
           "date": "2024-04-08",
-          "value": 31164.85,
+          "value": 31164.84,
           "spy": 21459.33
         },
         {
           "date": "2024-05-07",
-          "value": 30765.06,
+          "value": 30765.05,
           "spy": 21393.97
         },
         {
@@ -8517,16 +8517,16 @@
         {
           "date": "2024-07-09",
           "value": 32516.24,
-          "spy": 23068.33
+          "spy": 23068.34
         },
         {
           "date": "2024-08-07",
-          "value": 31294.73,
+          "value": 31294.72,
           "spy": 21526.07
         },
         {
           "date": "2024-09-06",
-          "value": 32939.15,
+          "value": 32939.14,
           "spy": 22426.69
         },
         {
@@ -8542,7 +8542,7 @@
         {
           "date": "2024-12-05",
           "value": 36620.45,
-          "spy": 25255.58
+          "spy": 25255.59
         },
         {
           "date": "2025-01-07",
@@ -8551,7 +8551,7 @@
         },
         {
           "date": "2025-02-07",
-          "value": 35818.13,
+          "value": 35818.12,
           "spy": 25094.56
         },
         {
@@ -8562,32 +8562,32 @@
         {
           "date": "2025-04-09",
           "value": 32368.62,
-          "spy": 22985.15
+          "spy": 22985.16
         },
         {
           "date": "2025-05-09",
           "value": 32955.06,
-          "spy": 23643.77
+          "spy": 23643.76
         },
         {
           "date": "2025-06-10",
           "value": 35405.71,
-          "spy": 25266.82
+          "spy": 25266.83
         },
         {
           "date": "2025-07-11",
-          "value": 36006.46,
+          "value": 36006.45,
           "spy": 26204.62
         },
         {
           "date": "2025-08-11",
           "value": 36530.9,
-          "spy": 26721.46
+          "spy": 26721.47
         },
         {
           "date": "2025-09-10",
           "value": 36802.21,
-          "spy": 27405.97
+          "spy": 27405.98
         },
         {
           "date": "2025-10-09",
@@ -8596,13 +8596,13 @@
         },
         {
           "date": "2025-11-07",
-          "value": 36773.25,
+          "value": 36773.24,
           "spy": 28272.44
         },
         {
           "date": "2025-12-09",
           "value": 37616.14,
-          "spy": 28781.02
+          "spy": 28781.03
         },
         {
           "date": "2026-01-09",
@@ -8611,28 +8611,28 @@
         },
         {
           "date": "2026-02-10",
-          "value": 39439.91,
+          "value": 39439.9,
           "spy": 29249.8
         },
         {
           "date": "2026-03-12",
           "value": 37925.11,
-          "spy": 28148.47
+          "spy": 28148.48
         },
         {
           "date": "2026-04-13",
           "value": 38051.43,
-          "spy": 29074.57
+          "spy": 29074.58
         },
         {
           "date": "2026-05-12",
-          "value": 39068.13,
+          "value": 39068.12,
           "spy": 31281.55
         },
         {
           "date": "2026-06-11",
           "value": 38637.96,
-          "spy": 31263.75
+          "spy": 31263.76
         },
         {
           "date": "2026-07-14",
@@ -8642,7 +8642,7 @@
         {
           "date": "2026-08-12",
           "value": 41303.97,
-          "spy": 32819.82
+          "spy": 32819.83
         },
         {
           "date": "2026-09-11",
@@ -8651,7 +8651,7 @@
         },
         {
           "date": "2026-10-12",
-          "value": 41076.1,
+          "value": 41076.09,
           "spy": 33140.26
         },
         {
@@ -8660,9 +8660,9 @@
           "spy": 31940.04
         },
         {
-          "date": "2026-12-02",
-          "value": 41776.49,
-          "spy": 31468.98
+          "date": "2026-12-03",
+          "value": 41504.59,
+          "spy": 31482.61
         }
       ],
       "audit": [
@@ -14391,13 +14391,13 @@
     },
     "higherCosts": {
       "start": "2018-01-02",
-      "end": "2026-12-02",
-      "returnPercent": 282.2069,
-      "spyPercent": 214.21890000000002,
-      "annualizedPercent": 16.230686606741695,
-      "spyDrawdownPercent": 33.71724244518848,
-      "drawdownPercent": 30.62442476848878,
-      "costs": 437.3211891718483,
+      "end": "2026-12-03",
+      "returnPercent": 279.8286,
+      "spyPercent": 214.355,
+      "annualizedPercent": 16.143990510236428,
+      "spyDrawdownPercent": 33.71727532114976,
+      "drawdownPercent": 30.624422364661026,
+      "costs": 437.3211412400631,
       "orderCount": 737,
       "curve": [
         {
@@ -14437,7 +14437,7 @@
         },
         {
           "date": "2018-08-02",
-          "value": 10757.39,
+          "value": 10757.38,
           "spy": 10606.48
         },
         {
@@ -14448,7 +14448,7 @@
         {
           "date": "2018-10-02",
           "value": 11226.38,
-          "spy": 11000.47
+          "spy": 11000.48
         },
         {
           "date": "2018-10-31",
@@ -14478,7 +14478,7 @@
         {
           "date": "2019-04-04",
           "value": 11804.22,
-          "spy": 10946.49
+          "spy": 10946.5
         },
         {
           "date": "2019-05-06",
@@ -14518,7 +14518,7 @@
         {
           "date": "2019-12-03",
           "value": 12855.93,
-          "spy": 11911.31
+          "spy": 11911.32
         },
         {
           "date": "2020-01-03",
@@ -14553,7 +14553,7 @@
         {
           "date": "2020-07-06",
           "value": 14410.78,
-          "spy": 12386.26
+          "spy": 12386.25
         },
         {
           "date": "2020-08-04",
@@ -14597,13 +14597,13 @@
         },
         {
           "date": "2021-04-06",
-          "value": 19175.69,
+          "value": 19175.68,
           "spy": 16049.78
         },
         {
           "date": "2021-05-05",
           "value": 19652.23,
-          "spy": 16430.35
+          "spy": 16430.36
         },
         {
           "date": "2021-06-04",
@@ -14618,11 +14618,11 @@
         {
           "date": "2021-08-04",
           "value": 20932.05,
-          "spy": 17405.15
+          "spy": 17405.16
         },
         {
           "date": "2021-09-02",
-          "value": 21935.1,
+          "value": 21935.09,
           "spy": 17968.57
         },
         {
@@ -14642,7 +14642,7 @@
         },
         {
           "date": "2022-01-03",
-          "value": 24067.47,
+          "value": 24067.46,
           "spy": 19068.2
         },
         {
@@ -14652,12 +14652,12 @@
         },
         {
           "date": "2022-03-04",
-          "value": 22805.53,
+          "value": 22805.52,
           "spy": 17250.43
         },
         {
           "date": "2022-04-04",
-          "value": 23593.87,
+          "value": 23593.86,
           "spy": 18290.21
         },
         {
@@ -14672,7 +14672,7 @@
         },
         {
           "date": "2022-07-06",
-          "value": 20217.32,
+          "value": 20217.31,
           "spy": 15411.56
         },
         {
@@ -14682,13 +14682,13 @@
         },
         {
           "date": "2022-09-02",
-          "value": 21074.21,
-          "spy": 15773.08
+          "value": 21074.2,
+          "spy": 15773.07
         },
         {
           "date": "2022-10-04",
           "value": 20168.57,
-          "spy": 15261.68
+          "spy": 15261.67
         },
         {
           "date": "2022-11-02",
@@ -14708,7 +14708,7 @@
         {
           "date": "2023-02-03",
           "value": 23014.74,
-          "spy": 16726.32
+          "spy": 16726.33
         },
         {
           "date": "2023-03-07",
@@ -14728,7 +14728,7 @@
         {
           "date": "2023-06-06",
           "value": 24187.5,
-          "spy": 17428.62
+          "spy": 17428.63
         },
         {
           "date": "2023-07-07",
@@ -14737,7 +14737,7 @@
         },
         {
           "date": "2023-08-07",
-          "value": 25923.39,
+          "value": 25923.38,
           "spy": 18420.28
         },
         {
@@ -14747,17 +14747,17 @@
         },
         {
           "date": "2023-10-05",
-          "value": 24135.83,
+          "value": 24135.82,
           "spy": 17410.29
         },
         {
           "date": "2023-11-03",
-          "value": 25055.29,
+          "value": 25055.28,
           "spy": 17828.22
         },
         {
           "date": "2023-12-05",
-          "value": 26104.58,
+          "value": 26104.57,
           "spy": 18726.83
         },
         {
@@ -14772,28 +14772,28 @@
         },
         {
           "date": "2024-03-07",
-          "value": 27682.06,
+          "value": 27682.05,
           "spy": 21199.84
         },
         {
           "date": "2024-04-08",
-          "value": 27898.25,
+          "value": 27898.24,
           "spy": 21427.22
         },
         {
           "date": "2024-05-07",
           "value": 28173.09,
-          "spy": 21361.95
+          "spy": 21361.96
         },
         {
           "date": "2024-06-06",
           "value": 28551.08,
-          "spy": 22085.66
+          "spy": 22085.67
         },
         {
           "date": "2024-07-09",
-          "value": 28933.98,
-          "spy": 23033.81
+          "value": 28933.97,
+          "spy": 23033.82
         },
         {
           "date": "2024-08-07",
@@ -14818,7 +14818,7 @@
         {
           "date": "2024-12-05",
           "value": 32682.53,
-          "spy": 25217.79
+          "spy": 25217.8
         },
         {
           "date": "2025-01-07",
@@ -14832,22 +14832,22 @@
         },
         {
           "date": "2025-03-11",
-          "value": 30764.81,
-          "spy": 23186.39
+          "value": 30764.8,
+          "spy": 23186.4
         },
         {
           "date": "2025-04-09",
           "value": 29511.28,
-          "spy": 22950.76
+          "spy": 22950.77
         },
         {
           "date": "2025-05-09",
-          "value": 30007.94,
+          "value": 30007.93,
           "spy": 23608.39
         },
         {
           "date": "2025-06-10",
-          "value": 31964.61,
+          "value": 31964.6,
           "spy": 25229.02
         },
         {
@@ -14883,7 +14883,7 @@
         {
           "date": "2026-01-09",
           "value": 35467.93,
-          "spy": 29288.32
+          "spy": 29288.33
         },
         {
           "date": "2026-02-10",
@@ -14898,7 +14898,7 @@
         {
           "date": "2026-04-13",
           "value": 35225.38,
-          "spy": 29031.07
+          "spy": 29031.08
         },
         {
           "date": "2026-05-12",
@@ -14907,7 +14907,7 @@
         },
         {
           "date": "2026-06-11",
-          "value": 35269.63,
+          "value": 35269.62,
           "spy": 31216.98
         },
         {
@@ -14922,23 +14922,23 @@
         },
         {
           "date": "2026-09-11",
-          "value": 36978.28,
+          "value": 36978.27,
           "spy": 32422.86
         },
         {
           "date": "2026-10-12",
           "value": 36809.5,
-          "spy": 33090.67
+          "spy": 33090.68
         },
         {
           "date": "2026-11-10",
-          "value": 38578.48,
+          "value": 38578.47,
           "spy": 31892.25
         },
         {
-          "date": "2026-12-02",
-          "value": 38220.69,
-          "spy": 31421.89
+          "date": "2026-12-03",
+          "value": 37982.86,
+          "spy": 31435.5
         }
       ],
       "audit": [
@@ -20811,9 +20811,9 @@
           "returnPercent": 147.52779999999998,
           "spyPercent": 89.86840000000001,
           "annualizedPercent": 25.470286769836846,
-          "spyDrawdownPercent": 33.71724244518848,
-          "drawdownPercent": 31.877606941517385,
-          "costs": 36.11033120784977,
+          "spyDrawdownPercent": 33.71727532114976,
+          "drawdownPercent": 31.87760518147411,
+          "costs": 36.110327454539274,
           "orderCount": 312,
           "curve": [
             {
@@ -20833,7 +20833,7 @@
             },
             {
               "date": "2018-04-04",
-              "value": 9981.26,
+              "value": 9981.25,
               "spy": 9869.74
             },
             {
@@ -20849,7 +20849,7 @@
             {
               "date": "2018-07-03",
               "value": 10341.96,
-              "spy": 10190.17
+              "spy": 10190.16
             },
             {
               "date": "2018-08-02",
@@ -20864,7 +20864,7 @@
             {
               "date": "2018-10-02",
               "value": 11212.3,
-              "spy": 11016.95
+              "spy": 11016.96
             },
             {
               "date": "2018-10-31",
@@ -20899,7 +20899,7 @@
             {
               "date": "2019-05-06",
               "value": 12129.64,
-              "spy": 11178.2
+              "spy": 11178.21
             },
             {
               "date": "2019-06-05",
@@ -20913,7 +20913,7 @@
             },
             {
               "date": "2019-08-05",
-              "value": 11927.9,
+              "value": 11927.89,
               "spy": 10887.33
             },
             {
@@ -20929,12 +20929,12 @@
             {
               "date": "2019-11-01",
               "value": 13000.07,
-              "spy": 11797.75
+              "spy": 11797.76
             },
             {
               "date": "2019-12-03",
               "value": 12994.24,
-              "spy": 11929.16
+              "spy": 11929.17
             },
             {
               "date": "2020-01-03",
@@ -20949,7 +20949,7 @@
             {
               "date": "2020-03-05",
               "value": 13256.48,
-              "spy": 11713.24
+              "spy": 11713.25
             },
             {
               "date": "2020-04-03",
@@ -20964,12 +20964,12 @@
             {
               "date": "2020-06-04",
               "value": 14227.34,
-              "spy": 12128.81
+              "spy": 12128.82
             },
             {
               "date": "2020-07-06",
               "value": 14641.81,
-              "spy": 12404.82
+              "spy": 12404.81
             },
             {
               "date": "2020-08-04",
@@ -20988,18 +20988,18 @@
             },
             {
               "date": "2020-11-02",
-              "value": 15850.75,
-              "spy": 12971.03
+              "value": 15850.74,
+              "spy": 12971.04
             },
             {
               "date": "2020-12-02",
               "value": 17620.41,
-              "spy": 14408.38
+              "spy": 14408.37
             },
             {
               "date": "2021-01-04",
               "value": 17695.47,
-              "spy": 14548.69
+              "spy": 14548.7
             },
             {
               "date": "2021-02-03",
@@ -21019,7 +21019,7 @@
             {
               "date": "2021-05-05",
               "value": 20483.77,
-              "spy": 16454.97
+              "spy": 16454.98
             },
             {
               "date": "2021-06-04",
@@ -21028,13 +21028,13 @@
             },
             {
               "date": "2021-07-06",
-              "value": 21554.18,
+              "value": 21554.17,
               "spy": 17191.0
             },
             {
               "date": "2021-08-04",
-              "value": 21901.39,
-              "spy": 17431.23
+              "value": 21901.38,
+              "spy": 17431.24
             },
             {
               "date": "2021-09-02",
@@ -21054,7 +21054,7 @@
             {
               "date": "2021-12-02",
               "value": 24019.58,
-              "spy": 18220.85
+              "spy": 18220.86
             },
             {
               "date": "2021-12-31",
@@ -23761,12 +23761,12 @@
         "qualityValue": {
           "start": "2018-01-02",
           "end": "2021-12-31",
-          "returnPercent": 141.5504,
+          "returnPercent": 141.55029999999996,
           "spyPercent": 89.86840000000001,
-          "annualizedPercent": 24.704807755173363,
-          "spyDrawdownPercent": 33.71724244518848,
-          "drawdownPercent": 30.617055273493477,
-          "costs": 45.42759565707675,
+          "annualizedPercent": 24.704794830772016,
+          "spyDrawdownPercent": 33.71727532114976,
+          "drawdownPercent": 30.617052872118755,
+          "costs": 45.42759080558307,
           "orderCount": 309,
           "curve": [
             {
@@ -23802,7 +23802,7 @@
             {
               "date": "2018-07-03",
               "value": 10289.39,
-              "spy": 10190.17
+              "spy": 10190.16
             },
             {
               "date": "2018-08-02",
@@ -23817,7 +23817,7 @@
             {
               "date": "2018-10-02",
               "value": 11246.43,
-              "spy": 11016.95
+              "spy": 11016.96
             },
             {
               "date": "2018-10-31",
@@ -23852,7 +23852,7 @@
             {
               "date": "2019-05-06",
               "value": 12047.48,
-              "spy": 11178.2
+              "spy": 11178.21
             },
             {
               "date": "2019-06-05",
@@ -23866,7 +23866,7 @@
             },
             {
               "date": "2019-08-05",
-              "value": 11887.45,
+              "value": 11887.44,
               "spy": 10887.33
             },
             {
@@ -23882,12 +23882,12 @@
             {
               "date": "2019-11-01",
               "value": 12910.08,
-              "spy": 11797.75
+              "spy": 11797.76
             },
             {
               "date": "2019-12-03",
               "value": 12885.83,
-              "spy": 11929.16
+              "spy": 11929.17
             },
             {
               "date": "2020-01-03",
@@ -23896,13 +23896,13 @@
             },
             {
               "date": "2020-02-04",
-              "value": 14122.82,
+              "value": 14122.81,
               "spy": 12743.37
             },
             {
               "date": "2020-03-05",
               "value": 13217.32,
-              "spy": 11713.24
+              "spy": 11713.25
             },
             {
               "date": "2020-04-03",
@@ -23917,12 +23917,12 @@
             {
               "date": "2020-06-04",
               "value": 14190.65,
-              "spy": 12128.81
+              "spy": 12128.82
             },
             {
               "date": "2020-07-06",
               "value": 14462.98,
-              "spy": 12404.82
+              "spy": 12404.81
             },
             {
               "date": "2020-08-04",
@@ -23942,17 +23942,17 @@
             {
               "date": "2020-11-02",
               "value": 15542.73,
-              "spy": 12971.03
+              "spy": 12971.04
             },
             {
               "date": "2020-12-02",
-              "value": 17217.39,
-              "spy": 14408.38
+              "value": 17217.38,
+              "spy": 14408.37
             },
             {
               "date": "2021-01-04",
               "value": 17249.03,
-              "spy": 14548.69
+              "spy": 14548.7
             },
             {
               "date": "2021-02-03",
@@ -23966,13 +23966,13 @@
             },
             {
               "date": "2021-04-06",
-              "value": 19267.15,
+              "value": 19267.14,
               "spy": 16073.83
             },
             {
               "date": "2021-05-05",
               "value": 19745.82,
-              "spy": 16454.97
+              "spy": 16454.98
             },
             {
               "date": "2021-06-04",
@@ -23981,13 +23981,13 @@
             },
             {
               "date": "2021-07-06",
-              "value": 20649.67,
+              "value": 20649.66,
               "spy": 17191.0
             },
             {
               "date": "2021-08-04",
               "value": 21036.64,
-              "spy": 17431.23
+              "spy": 17431.24
             },
             {
               "date": "2021-09-02",
@@ -24007,11 +24007,11 @@
             {
               "date": "2021-12-02",
               "value": 23296.52,
-              "spy": 18220.85
+              "spy": 18220.86
             },
             {
               "date": "2021-12-31",
-              "value": 24155.04,
+              "value": 24155.03,
               "spy": 18986.84
             }
           ],
@@ -26771,13 +26771,13 @@
         "label": "retrospective_test",
         "qualityOnly": {
           "start": "2022-01-03",
-          "end": "2026-12-02",
-          "returnPercent": 68.62349999999999,
-          "spyPercent": 65.10959999999999,
-          "annualizedPercent": 11.224244012836614,
-          "spyDrawdownPercent": 24.496397327386816,
-          "drawdownPercent": 26.753445891199608,
-          "costs": 38.972497606437216,
+          "end": "2026-12-03",
+          "returnPercent": 67.52599999999998,
+          "spyPercent": 65.18110000000001,
+          "annualizedPercent": 11.069975065393978,
+          "spyDrawdownPercent": 24.49638885379867,
+          "drawdownPercent": 26.753443090513024,
+          "costs": 38.97249702624211,
           "orderCount": 405,
           "curve": [
             {
@@ -26792,7 +26792,7 @@
             },
             {
               "date": "2022-03-04",
-              "value": 9161.83,
+              "value": 9161.82,
               "spy": 9064.42
             },
             {
@@ -26823,12 +26823,12 @@
             {
               "date": "2022-09-02",
               "value": 8114.36,
-              "spy": 8288.13
+              "spy": 8288.12
             },
             {
               "date": "2022-10-04",
               "value": 7756.73,
-              "spy": 8019.41
+              "spy": 8019.4
             },
             {
               "date": "2022-11-02",
@@ -26918,7 +26918,7 @@
             {
               "date": "2024-04-08",
               "value": 12579.14,
-              "spy": 11259.15
+              "spy": 11259.16
             },
             {
               "date": "2024-05-07",
@@ -26943,7 +26943,7 @@
             {
               "date": "2024-09-06",
               "value": 13295.31,
-              "spy": 11766.71
+              "spy": 11766.7
             },
             {
               "date": "2024-10-07",
@@ -26963,7 +26963,7 @@
             {
               "date": "2025-01-07",
               "value": 13907.32,
-              "spy": 12900.41
+              "spy": 12900.4
             },
             {
               "date": "2025-02-07",
@@ -26993,7 +26993,7 @@
             {
               "date": "2025-07-11",
               "value": 14533.37,
-              "spy": 13748.89
+              "spy": 13748.88
             },
             {
               "date": "2025-08-11",
@@ -27002,7 +27002,7 @@
             },
             {
               "date": "2025-09-10",
-              "value": 14854.57,
+              "value": 14854.56,
               "spy": 14379.21
             },
             {
@@ -27028,7 +27028,7 @@
             {
               "date": "2026-02-10",
               "value": 15919.22,
-              "spy": 15346.62
+              "spy": 15346.61
             },
             {
               "date": "2026-03-12",
@@ -27076,9 +27076,9 @@
               "spy": 16758.11
             },
             {
-              "date": "2026-12-02",
-              "value": 16862.35,
-              "spy": 16510.96
+              "date": "2026-12-03",
+              "value": 16752.6,
+              "spy": 16518.11
             }
           ],
           "audit": [
@@ -30114,13 +30114,13 @@
         },
         "qualityValue": {
           "start": "2022-01-03",
-          "end": "2026-12-02",
-          "returnPercent": 60.0649,
-          "spyPercent": 65.10959999999999,
-          "annualizedPercent": 10.05093354165789,
-          "spyDrawdownPercent": 24.496397327386816,
-          "drawdownPercent": 21.20538401235199,
-          "costs": 61.411996117417196,
+          "end": "2026-12-03",
+          "returnPercent": 59.069100000000006,
+          "spyPercent": 65.18110000000001,
+          "annualizedPercent": 9.905408621206702,
+          "spyDrawdownPercent": 24.49638885379867,
+          "drawdownPercent": 21.205383864280964,
+          "costs": 61.411996708790355,
           "orderCount": 426,
           "curve": [
             {
@@ -30160,18 +30160,18 @@
             },
             {
               "date": "2022-08-04",
-              "value": 9178.49,
+              "value": 9178.48,
               "spy": 8751.51
             },
             {
               "date": "2022-09-02",
               "value": 8774.5,
-              "spy": 8288.13
+              "spy": 8288.12
             },
             {
               "date": "2022-10-04",
               "value": 8398.44,
-              "spy": 8019.41
+              "spy": 8019.4
             },
             {
               "date": "2022-11-02",
@@ -30195,7 +30195,7 @@
             },
             {
               "date": "2023-03-07",
-              "value": 9308.18,
+              "value": 9308.19,
               "spy": 8488.91
             },
             {
@@ -30261,7 +30261,7 @@
             {
               "date": "2024-04-08",
               "value": 11645.06,
-              "spy": 11259.15
+              "spy": 11259.16
             },
             {
               "date": "2024-05-07",
@@ -30286,7 +30286,7 @@
             {
               "date": "2024-09-06",
               "value": 12637.7,
-              "spy": 11766.71
+              "spy": 11766.7
             },
             {
               "date": "2024-10-07",
@@ -30306,7 +30306,7 @@
             {
               "date": "2025-01-07",
               "value": 12716.21,
-              "spy": 12900.41
+              "spy": 12900.4
             },
             {
               "date": "2025-02-07",
@@ -30336,7 +30336,7 @@
             {
               "date": "2025-07-11",
               "value": 13680.75,
-              "spy": 13748.89
+              "spy": 13748.88
             },
             {
               "date": "2025-08-11",
@@ -30371,7 +30371,7 @@
             {
               "date": "2026-02-10",
               "value": 15203.63,
-              "spy": 15346.62
+              "spy": 15346.61
             },
             {
               "date": "2026-03-12",
@@ -30419,9 +30419,9 @@
               "spy": 16758.11
             },
             {
-              "date": "2026-12-02",
-              "value": 16006.49,
-              "spy": 16510.96
+              "date": "2026-12-03",
+              "value": 15906.91,
+              "spy": 16518.11
             }
           ],
           "audit": [
